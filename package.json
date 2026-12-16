@@ -1,0 +1,30 @@
+{
+  "name": "dittofeed-campaign-agent",
+  "version": "0.0.1",
+  "description": "MCP server that lets an AI agent plan, dry-run and (with human approval) create Dittofeed campaigns.",
+  "license": "MIT",
+  "author": "Neha Shandilya",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "dittofeed-campaign-agent": "dist/server.js"
+  },
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
